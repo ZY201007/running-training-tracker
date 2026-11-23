@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+
+# Android / IntelliJ
+local.properties
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+captures/
+.externalNativeBuild/
+.cxx/
+user-home/
+migrations/
+
+# 构建产物
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+
+# 签名与密钥（禁止提交）
+*.jks
+*.keystore
+keystore.properties
+debug.keystore
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log

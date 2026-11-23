@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 中心安全区内的白色圆形计时标记。 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,34 A20,20 0 1,1 53.99,34 Z" />
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M52,42h4v13h-4zM52,58h4v4h-4z" />
+</vector>
