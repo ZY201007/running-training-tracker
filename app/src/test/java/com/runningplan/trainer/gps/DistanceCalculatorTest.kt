@@ -10,11 +10,11 @@ class DistanceCalculatorTest {
     private fun pt(lat: Double, lng: Double): GpsPoint =
         GpsPoint(lat, lng, 8f, 4f, 0L)
 
-    /** 赤道上经度相差 1 度 = R * pi/180 ≈ 111194.9266 m。 */
+    /** 赤道上经度相差 1 度 = R * pi/180 ≈ 111195.0802 m（R = 6371008.8 m）。 */
     @Test
     fun oneDegreeLongitudeAtEquator() {
         val distance = DistanceCalculator.haversineMeters(pt(0.0, 0.0), pt(0.0, 1.0))
-        assertEquals(111_194.9266, distance, 0.01)
+        assertEquals(111_195.0802, distance, 0.01)
     }
 
     /** 纬度相差 0.001 度 ≈ 111.1949 m。 */
